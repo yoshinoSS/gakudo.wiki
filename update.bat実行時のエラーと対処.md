@@ -38,4 +38,5 @@ OSError: Could not update dependencies. You will need to run '"C:\Users\yoshino\
 対処案
 https://zenn.dev/disneyresidents/articles/discordpy134
 
-結果：
+結果：引き続きエラー
+[[エラー10月5日]]
