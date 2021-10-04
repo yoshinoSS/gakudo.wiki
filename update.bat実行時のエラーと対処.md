@@ -32,3 +32,10 @@ Traceback (most recent call last):
   File "C:\Users\yoshino\Desktop\musicbot\MusicBot\update.py", line 19, in update_deps
     raise OSError("Could not update dependencies. You will need to run '\"{0}\" -m pip install -U -r requirements.txt' yourself.".format(sys.executable))
 OSError: Could not update dependencies. You will need to run '"C:\Users\yoshino\AppData\Local\Programs\Python\Python39\python.exe" -m pip install -U -r requirements.txt' yourself.
+
+
+***
+対処案
+https://zenn.dev/disneyresidents/articles/discordpy134
+
+結果：
