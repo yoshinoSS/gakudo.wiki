@@ -1,2 +1,3 @@
 Welcome to the gakudo wiki!
-[[musicbot]]
+
+[[musicbot]]関連
